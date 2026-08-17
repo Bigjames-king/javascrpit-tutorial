@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!--<button onclick="choose('heads')">Heads</button>
+  <button onclick="choose('tails')">Tails</button>
+  <p class="js-para"></p>-->
+
+  <input placeholder="Name" class="js-inpElem" onkeydown="
+  entryKey(event)
+  ">
+  <button onclick="
+  namee();
+  "
+   class="js-sub">Submit</button>
+  <p class="js-para"></p>
+
+
+  <script>
+    const inputName = document.querySelector('.js-inpElem')
+
+    function namee() {document.querySelector('.js-para')
+      .innerHTML = `Your Name is: ${inputName.value}`
+    }
+
+    function entryKey (event) {
+      if (event.key === 'Enter'){
+      namee()
+    }}
+
+
+    /*function choose(side){
+      console.log(document.querySelector('.js-para')
+      .innerHTML = 'You chose: ' + side);
+    }*/
+
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,13 @@
+.orange-button {
+  background-color: orange;
+  color: white;
+  border: none;
+}
+
+.yellow-button {
+  background-color: yellow;
+}
+
+button {
+  border-radius: 5px;
+}
